@@ -1,0 +1,3 @@
+Welcome to the GetSlides wiki!
+
+GetSlides is an application for real-time control of presentation flow. Users are able to share their presentation with each other without any need for plugins or flash players. Uploaded presentations are .pdf file and, while presented, they are converted to a HTML by PDF.JS. Application supports two types of users: anonymous and logged users. Anonymous users can only watch presentations and logged user can both watch and present. When user decides to present, he is given a 4-digit number which other users have to enter before they are allowed to view content of presentation.  
